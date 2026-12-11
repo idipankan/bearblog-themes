@@ -13,6 +13,7 @@ font or JavaScript dependency.
 |------|---------|
 | [bearblog-blueprint.css](./bearblog-blueprint.css) | Complete theme stylesheet |
 | [blueprint-mermaid.js](./blueprint-mermaid.js) | Optional Mermaid renderer |
+| [dataops-copilot-post.md](./dataops-copilot-post.md) | Bear-ready DataOps article using diagrams, screenshot evidence, and metric cards |
 | [css-reference-blueprint.md](./css-reference-blueprint.md) | Installation and markup reference |
 
 ## Install the theme
@@ -202,6 +203,60 @@ flowchart LR
 The grid-backed frame remains visible before the renderer loads. If the CDN is
 blocked, the original diagram source remains readable and the page reports the
 rendering error in the browser console.
+
+For a dense architecture diagram, add `diagram-scroll` to its `.diagram` figure.
+The optional renderer preserves the SVG's natural width instead of shrinking
+labels to fit the page. A `46rem` minimum canvas is the fallback before rendering.
+The figure scrolls horizontally; make it keyboard-focusable and describe this
+behavior. Install the updated CSS and Mermaid script together to use this sizing:
+
+```html
+<figure class="diagram wide diagram-scroll" tabindex="0" role="group" aria-label="Architecture diagram. Scroll horizontally on small screens.">
+<pre class="mermaid">
+flowchart TB
+  A[Agent] --> B[Knowledge base]
+</pre>
+<figcaption>Agent retrieval architecture</figcaption>
+</figure>
+```
+
+## Screenshot evidence
+
+Use `.screenshot` for uncropped product screenshots, with optional `wide` for
+desktop detail. Link the image to its original URL so readers can inspect small
+labels without a lightbox script. Set the real image dimensions to reserve space
+while loading. Do not recolor screenshots in dark mode.
+
+```html
+<figure class="screenshot wide">
+<a href="portal.webp" target="_blank" rel="noopener noreferrer">
+<img src="portal.webp" width="1200" height="600" loading="lazy" decoding="async" alt="Azure resources used by the agent">
+</a>
+<figcaption>Select the screenshot to view the original.</figcaption>
+</figure>
+```
+
+Keep dense source images in native `details` elements when a Mermaid diagram or
+HTML table already presents their contents. Omit `wide` from figures inside
+`details` so they stay within the disclosure.
+
+## Metric cards
+
+Use a `.metrics` description list for evaluation snapshots or measured results.
+Each card has a label (`dt`), a value (`dd`), and optional context (`small`).
+Cards wrap to the available width without JavaScript.
+
+```html
+<dl class="metrics" aria-label="Evaluation snapshot">
+<div><dt>Groundedness</dt><dd>100%<small>14 / 14 scored cases</small></dd></div>
+<div><dt>Task completion</dt><dd>70%<small>14 / 20 scored cases</small></dd></div>
+<div><dt>Tool selection</dt><dd>N/A<small>Not scored</small></dd></div>
+</dl>
+```
+
+Retain per-metric denominators and missing values rather than presenting them as
+uniform pass rates. The [DataOps article](./dataops-copilot-post.md) pairs its
+cards with the original screenshot for verification.
 
 ## Walkthrough steps
 

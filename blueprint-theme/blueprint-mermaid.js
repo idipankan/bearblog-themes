@@ -90,6 +90,18 @@
             nodes: diagrams,
             suppressErrors: false,
         });
+
+        for (const diagram of diagrams) {
+            if (diagram.parentElement.classList.contains('diagram-scroll')) {
+                const svg = diagram.querySelector('svg');
+                if (svg) {
+                    diagram.style.setProperty(
+                        '--diagram-natural-width',
+                        `${Math.ceil(svg.viewBox.baseVal.width)}px`,
+                    );
+                }
+            }
+        }
     };
 
     const queueRender = () => {

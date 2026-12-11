@@ -55,6 +55,8 @@ to the header instead of leaving a large blank lead-in.
 | `--color-signal` | Warnings and highlighted terms | `#e65424` |
 | `--content-width` | Reading width | `760px` |
 | `--wide-width` | Wide diagrams and flows | `1080px` |
+| `--post-title-size` | Fluid article title size | `2rem` to `3.35rem` |
+| `--post-title-measure` | Article title line length | `22ch` |
 | `--font-body` | Body font stack | System sans-serif |
 | `--font-mono` | Code and metadata font stack | System monospace |
 

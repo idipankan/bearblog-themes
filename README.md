@@ -11,6 +11,7 @@ Each theme is a self-contained folder with a stylesheet, a developer reference d
 
 | Theme | Folder | Description |
 |-------|--------|-------------|
+| Blueprint | [`blueprint-theme/`](blueprint-theme/) | Minimal technical theme with code consoles, diagrams, flows, and walkthrough steps |
 | MS-DOS | [`ms-dos/`](ms-dos/) | Retro DOS/CRT terminal aesthetic with boot loader and scanline effects |
 | Travel | [`travel-theme/`](travel-theme/) | Minimal, elegant theme with photo galleries and a carousel |
 | Twenty Twenty-Two | [`twentytwentytwo/`](twentytwentytwo/) | Warm, editorial blog theme with serif headings, photo grids, and carousels |
@@ -43,6 +44,9 @@ Every theme exposes its colors, fonts, and sizing as CSS custom properties in a 
 
 ```text
 bear-css/
+├── blueprint-theme/
+│   ├── bearblog-blueprint.css
+│   └── css-reference-blueprint.md
 ├── ms-dos/
 │   ├── ms-dos.css
 │   └── css-reference-ms-dos.md

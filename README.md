@@ -16,7 +16,7 @@ Each theme is a self-contained folder with a stylesheet, a developer reference d
 | Travel | [`travel-theme/`](travel-theme/) | Minimal, elegant theme with photo galleries and a carousel |
 | Twenty Twenty-Two | [`twentytwentytwo/`](twentytwentytwo/) | Warm, editorial blog theme with serif headings, photo grids, and carousels |
 
-Each folder contains a `css-reference-*.md` file documenting that theme's CSS variables, sections, and customization tips.
+Each folder contains a `css-reference-*.md` file documenting that theme's CSS variables, sections, and customization tips. The `demo-post.md` in each folder is copy-ready sample content that exercises the theme's distinctive components.
 
 For gallery-only instructions and copyable photo layouts, use the
 [Travel gallery guide](travel-theme/gallery-guide.md) or the
@@ -26,7 +26,7 @@ For gallery-only instructions and copyable photo layouts, use the
 
 1. Open the theme's `.css` file in this repo and copy its full contents.
 2. In your Bear Blog dashboard, go to **Design → Custom CSS** and paste the contents in.
-3. If the theme ships a `.js` file (e.g. `travel-gallery.js` or `twentytwentytwo-gallery.js`), paste its contents inside a separate `<script>...</script>` block in **Footer Directives**. Keep other plugins and their script blocks intact.
+3. If the theme ships a `.js` file (e.g. `blueprint-mermaid.js`, `travel-gallery.js`, or `twentytwentytwo-gallery.js`), paste its contents inside a separate `<script>...</script>` block in **Footer Directives**. Keep other plugins and their script blocks intact.
 4. Save and preview your blog.
 
 ## Customizing a theme
@@ -46,16 +46,21 @@ Every theme exposes its colors, fonts, and sizing as CSS custom properties in a 
 bear-css/
 ├── blueprint-theme/
 │   ├── bearblog-blueprint.css
+│   ├── blueprint-mermaid.js
+│   ├── demo-post.md
 │   └── css-reference-blueprint.md
 ├── ms-dos/
+│   ├── demo-post.md
 │   ├── ms-dos.css
 │   └── css-reference-ms-dos.md
 ├── travel-theme/
 │   ├── bearblog-travel.css
+│   ├── demo-post.md
 │   ├── travel-gallery.js
 │   └── css-reference-travel.md
 ├── twentytwentytwo/
 │   ├── bearblog-twentytwentytwo.css
+│   ├── demo-post.md
 │   ├── twentytwentytwo-gallery.js
 │   ├── photo-samples.md
 │   └── css-reference-twentytwentytwo.md

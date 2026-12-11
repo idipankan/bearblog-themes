@@ -12,6 +12,7 @@ font or JavaScript dependency.
 | File | Purpose |
 |------|---------|
 | [bearblog-blueprint.css](./bearblog-blueprint.css) | Complete theme stylesheet |
+| [blueprint-mermaid.js](./blueprint-mermaid.js) | Optional Mermaid renderer |
 | [css-reference-blueprint.md](./css-reference-blueprint.md) | Installation and markup reference |
 
 ## Install the theme
@@ -22,7 +23,8 @@ font or JavaScript dependency.
 4. Use the optional markup in this guide when a post contains diagrams, a
    sequence, a callout, or a terminal transcript.
 
-No Footer Directives or JavaScript are required.
+No Footer Directives or JavaScript are required for the base theme. Add the
+optional Mermaid integration only when a blog uses Mermaid diagrams.
 
 ## Design system
 
@@ -152,8 +154,25 @@ canvas:
 </figure>
 ```
 
-If you add Mermaid JavaScript separately, place Mermaid source in a `pre` with
-the `mermaid` class:
+Install the optional renderer:
+
+1. Open **Design** then **Footer Directives**.
+2. Paste the full contents of [blueprint-mermaid.js](./blueprint-mermaid.js)
+   inside `<script>...</script>` tags.
+3. Keep other script blocks in the Footer Directives.
+
+```html
+<script>
+/* Paste the full contents of blueprint-mermaid.js here. */
+</script>
+```
+
+The integration loads Mermaid 11 from jsDelivr only when a page contains a
+`.mermaid` block. It uses strict rendering and follows the reader's light or
+dark system preference. Changing that preference redraws the diagrams with the
+matching Blueprint palette.
+
+Place Mermaid source in a `pre` with the `mermaid` class:
 
 ```html
 <pre class="mermaid">
@@ -163,8 +182,9 @@ flowchart LR
 </pre>
 ```
 
-The diagram frame remains useful even before a Mermaid renderer transforms the
-source.
+The grid-backed frame remains visible before the renderer loads. If the CDN is
+blocked, the original diagram source remains readable and the page reports the
+rendering error in the browser console.
 
 ## Walkthrough steps
 

@@ -662,6 +662,23 @@ pre.mermaid::before {
     content: none;
 }
 
+pre.mermaid[data-processed="true"] {
+    padding: clamp(1rem, 3vw, 2rem);
+}
+
+pre.mermaid > svg {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+}
+
+pre.mermaid .nodeLabel,
+pre.mermaid .edgeLabel {
+    font-family: var(--font-body);
+}
+
 .flow {
     display: flex;
     align-items: center;

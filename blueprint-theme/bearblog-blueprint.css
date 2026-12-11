@@ -134,6 +134,12 @@ nav {
 }
 
 header {
+    min-height: 76px;
+    padding: 0 max(var(--page-gutter), calc((100vw - var(--wide-width)) / 2));
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
     border-bottom: 1px solid var(--color-border);
 }
 
@@ -149,6 +155,14 @@ nav {
     flex-wrap: wrap;
 }
 
+header > nav {
+    width: auto;
+    min-height: 0;
+    margin: 0 0 0 auto;
+    padding: 0;
+    background: transparent;
+}
+
 nav p {
     margin: 0;
 }
@@ -156,6 +170,7 @@ nav p {
 .title,
 nav .title,
 nav h1,
+header > a.title,
 header .title,
 header h1 {
     margin: 0;
@@ -175,6 +190,23 @@ header h1 a {
     text-decoration: none;
 }
 
+a.title,
+header > a.title {
+    display: inline-flex;
+    align-items: center;
+    flex: 0 0 auto;
+    color: var(--color-foreground);
+    text-decoration: none;
+}
+
+a.title h1,
+header > a.title h1 {
+    font: inherit;
+    letter-spacing: inherit;
+}
+
+a.title::before,
+header > a.title::before,
 .title a::before,
 nav .title a::before,
 nav h1 a::before,
@@ -222,7 +254,7 @@ article,
 .post-content {
     width: min(100%, var(--content-width));
     margin: 0 auto;
-    padding: clamp(2.5rem, 7vw, 5.5rem) var(--page-gutter);
+    padding: clamp(2rem, 4vw, 3rem) var(--page-gutter);
 }
 
 main > article,
@@ -509,6 +541,7 @@ pre code,
 
 .highlight pre,
 .code pre {
+    width: 100%;
     margin: 0;
     border: 0;
     box-shadow: none;
@@ -646,6 +679,8 @@ figure.diagram figcaption {
 }
 
 pre.mermaid {
+    width: 100%;
+    margin: 0;
     padding: 1.5rem;
     border-color: var(--color-border);
     background-color: var(--color-surface);
@@ -1000,6 +1035,21 @@ footer a {
         max-width: 12ch;
     }
 
+    @media (max-width: 560px) {
+        header {
+            align-items: flex-start;
+            flex-direction: column;
+            gap: 0.65rem;
+            padding-top: 0.85rem;
+            padding-bottom: 0.85rem;
+        }
+
+        header > nav {
+            width: 100%;
+            margin-left: 0;
+        }
+    }
+
     h2 {
         margin-top: 3.5rem;
     }
@@ -1039,6 +1089,24 @@ footer a {
         border-right: 0;
         border-left: 0;
         border-radius: 0;
+    }
+
+    .highlight pre,
+    .code pre,
+    details > pre,
+    figure.diagram pre.mermaid {
+        width: 100%;
+        margin-right: 0;
+        margin-left: 0;
+        border-right: 1px solid #283640;
+        border-left: 1px solid #283640;
+        border-radius: var(--radius-md);
+    }
+
+    details > pre {
+        width: auto;
+        margin-right: 1.05rem;
+        margin-left: 1.05rem;
     }
 
     .author-box {

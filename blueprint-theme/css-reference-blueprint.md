@@ -39,6 +39,10 @@ quiet blue grid for diagrams. Dark mode follows the reader's operating system.
 Syntax colors remain readable against the same terminal-like code surface in
 both modes.
 
+The site title and navigation share one compact masthead. On screens up to 560
+pixels wide, the navigation moves to a second row. Post content also starts close
+to the header instead of leaving a large blank lead-in.
+
 ### Core variables
 
 | Variable | Purpose | Default |

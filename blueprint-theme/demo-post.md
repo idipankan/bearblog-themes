@@ -1,7 +1,10 @@
----
 title: Tracing a request from edge to worker
-description: A Blueprint theme demonstration using flows, Mermaid, code, steps, callouts, and tables
----
+meta_description: A Blueprint theme demonstration using flows, Mermaid, code, steps, callouts, and tables
+tags: demo, blueprint, technical
+discoverable: false
+___
+
+<!-- markdownlint-disable-file -->
 
 A technical walkthrough should make the system visible before it asks the reader
 to inspect every line of code. This demo uses the Blueprint components to trace

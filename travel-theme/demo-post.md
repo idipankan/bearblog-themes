@@ -1,7 +1,10 @@
----
 title: A long way through the western valleys
-description: A Travel theme demonstration with portrait figures, photo grids, captions, and a carousel
----
+meta_description: A Travel theme demonstration with portrait figures, photo grids, captions, and a carousel
+tags: demo, travel, photography
+discoverable: false
+___
+
+<!-- markdownlint-disable-file -->
 
 The road narrowed after the last town, then opened into a valley where the
 weather changed every few minutes. This post demonstrates the Travel theme's

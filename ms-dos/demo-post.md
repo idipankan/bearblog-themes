@@ -1,7 +1,10 @@
----
 title: Booting a local packet lab
-description: An MS-DOS theme demonstration with terminal code, tables, links, and retro media
----
+meta_description: An MS-DOS theme demonstration with terminal code, tables, links, and retro media
+tags: demo, ms-dos, terminal
+discoverable: false
+___
+
+<!-- markdownlint-disable-file -->
 
 The machine is ready. The display is blue, the cursor is waiting, and the first
 packet is about to leave the local interface.

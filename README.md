@@ -16,7 +16,7 @@ Each theme is a self-contained folder with a stylesheet, a developer reference d
 | Travel | [`travel-theme/`](travel-theme/) | Minimal, elegant theme with photo galleries and a carousel |
 | Twenty Twenty-Two | [`twentytwentytwo/`](twentytwentytwo/) | Warm, editorial blog theme with serif headings, photo grids, and carousels |
 
-Each folder contains a `css-reference-*.md` file documenting that theme's CSS variables, sections, and customization tips. The `demo-post.md` in each folder is copy-ready sample content that exercises the theme's distinctive components.
+Each folder contains a `css-reference-*.md` file documenting that theme's CSS variables, sections, and customization tips. The `demo-post.md` in each folder uses Bear Blog's native post-header format and can be pasted into the full post editor without changing it. Each demo exercises that theme's distinctive components.
 
 For gallery-only instructions and copyable photo layouts, use the
 [Travel gallery guide](travel-theme/gallery-guide.md) or the

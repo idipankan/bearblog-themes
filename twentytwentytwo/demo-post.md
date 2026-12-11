@@ -1,7 +1,10 @@
----
 title: Notes from a week in the high country
-description: A Twenty Twenty-Two theme demonstration with editorial typography, mixed photo grids, and carousels
----
+meta_description: A Twenty Twenty-Two theme demonstration with editorial typography, mixed photo grids, and carousels
+tags: demo, editorial, photography
+discoverable: false
+___
+
+<!-- markdownlint-disable-file -->
 
 The week began with rain on the lower road and ended above the tree line. Between
 those points were narrow trails, old cabins, and a sequence of landscapes that

@@ -26,6 +26,12 @@ font or JavaScript dependency.
 No Footer Directives or JavaScript are required for the base theme. Add the
 optional Mermaid integration only when a blog uses Mermaid diagrams.
 
+> [!IMPORTANT]
+> CSS cannot render Mermaid source. Install the optional JavaScript integration
+> below before publishing a post with `<pre class="mermaid">`. If the source
+> remains visible as a code block, check the page source for
+> `[data-processed="true"]`; its absence means the Footer Directive did not run.
+
 ## Design system
 
 The light theme uses a warm paper background, ink text, a cobalt accent, and a
@@ -171,6 +177,11 @@ The integration loads Mermaid 11 from jsDelivr only when a page contains a
 `.mermaid` block. It uses strict rendering and follows the reader's light or
 dark system preference. Changing that preference redraws the diagrams with the
 matching Blueprint palette.
+
+The live page should contain an SVG inside `pre.mermaid` after loading. A
+successful render also adds `data-processed="true"` to the `pre` element. If a
+block retains only its text, confirm that the script block was saved in Footer
+Directives and not mixed into the post body.
 
 Place Mermaid source in a `pre` with the `mermaid` class:
 
